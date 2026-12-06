@@ -9,7 +9,7 @@
 
 ## ダウンロード
 
-右側の「Releases」(または https://github.com/i-hinto/whisper-mojiokoshi-set-ver1.1/releases )から、`Whisper-mojiokoshi-Ver1.1-set.zip` をダウンロードします(展開すると「Whisper文字起こしVer1.1セット」フォルダができます)。
+右側の「Releases」(または https://github.com/i-hinto/whisper-mojiokoshi-set-ver1.1/releases )から、`whisper-mojiokoshi-ver1.1-set.zip` をダウンロードします(展開すると「Whisper文字起こしVer1.1セット」フォルダができます)。
 
 1. zipを右クリック →「プロパティ」→ 下のほうの「**許可する**」にチェック →「OK」
    (これをしないと、ダブルクリックしたときに警告が出て止まることがあります)
